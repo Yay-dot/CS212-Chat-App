@@ -1,0 +1,2 @@
+# Spell checker — plan
+STUDENT WRITES load_word_list and unknown_words. Use a set for lookup and difflib.get_close_matches with cutoff 0; this ranks similarity via SequenceMatcher, not Levenshtein distance. Ask once per distinct unknown word; replace approved words in the working message, preserving punctuation and initial capitalization. Store the original message in history and derive the remembered name from the original message. Names may be flagged by the small vocabulary; decline unwanted suggestions.
